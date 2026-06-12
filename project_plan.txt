@@ -1,0 +1,7 @@
+MVP Features
+- Google Login
+- Daily Missions
+- XP System
+- Streaks
+- Profile Page
+- Firebase Backend
